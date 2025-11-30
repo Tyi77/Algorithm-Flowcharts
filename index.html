@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph Algo Master | The Ultimate Guide</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Prism.js for Syntax Highlighting -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.28.1/cytoscape.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dagre/0.8.5/dagre.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape-dagre/2.5.0/cytoscape-dagre.min.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <h1>Graph Algo <span class="highlight">Master</span></h1>
+            <p>精通 Graph 演算法的互動式路線圖</p>
+        </header>
+
+        <div id="cy" class="graph-container"></div>
+
+        <div class="instruction-overlay">
+            <p>點擊節點開始學習</p>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="info-modal" class="modal hidden">
+        <div class="modal-content glass-panel">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-title">Algorithm Title</h2>
+                <div class="difficulty-badge" id="modal-difficulty">Easy</div>
+            </div>
+            <div class="modal-body">
+                <!-- Detailed Content -->
+                <div class="section">
+                    <h3>深度教學</h3>
+                    <div id="modal-desc" class="content-text"></div>
+                </div>
+
+                <!-- Code Implementation -->
+                <div class="section">
+                    <h3>實作</h3>
+                    <div class="code-tabs">
+                        <button class="tab-btn active" data-lang="cpp">C++</button>
+                        <button class="tab-btn" data-lang="python">Python</button>
+                        <button class="tab-btn" data-lang="csharp">C#</button>
+                        <button class="tab-btn" data-lang="java">Java</button>
+                    </div>
+                    <div class="code-container">
+                        <pre><code id="modal-code" class="language-cpp"></code></pre>
+                    </div>
+                </div>
+
+                <!-- Practice Links -->
+                <div class="section">
+                    <h3>練習</h3>
+                    <div id="modal-links" class="links-container">
+                        <!-- Links populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data and Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-c.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-java.min.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
